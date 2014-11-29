@@ -13,6 +13,9 @@ analytics technology stack based on Lucene.
 1.  Copy the `bin` and `lib` directories into the 
     [BIBFRAME Search and Display Catalog][BFC] `search` directory.
 
+1.  Running [Elastic Search][ES] for the first time will create a `data`
+    directory where the BIBFRAME index is stored.
+
 ### Starting Elastic Search
 From the command-line, change directories to the `cd bibframe-catalog/search/bin`
 (or `cd bibframe-catalog\search\bin` on Microsoft Windows) directory.
