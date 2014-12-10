@@ -13,9 +13,15 @@ located at (https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.0.0).
 
 #### Starting Fedora 4
 From the command-line, change directories to the fedora in bibframe directory.
-`cd bibframe-catalog/fedora` (for Windows `cd bibframe-catalog\fedora`). 
+`cd bibframe-catalog/fedora` (for Windows `cd bibframe-catalog\fedora`) 
 
-1.  Start `java -jar crepo-webapp-4.0.0-jetty-console.war --headless`
+1.  Start `java -jar -server -Dfcrepo.modeshape.configuration=file:/path/to/bibframe-catalog/fedora/repository.json --headless`
+
+To run Fedora without the BIBFRAME specific Content models:  
+
+1.  Start `java -jar -server fcrepo-webapp-4.0.0-jetty-console.war --headless`
+
+
 
 #### Stopping Fedora 4
 
