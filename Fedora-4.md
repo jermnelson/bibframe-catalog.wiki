@@ -15,7 +15,7 @@ located at (https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.0.0).
 From the command-line, change directories to the fedora in bibframe directory.
 `cd bibframe-catalog/fedora` (for Windows `cd bibframe-catalog\fedora`) 
 
-1.  Start `java -jar -server -Dfcrepo.modeshape.configuration=file:/path/to/bibframe-catalog/fedora/repository.json --headless`
+1.  Start `java -jar -server -Dfcrepo.modeshape.configuration=file:/path/to/bibframe-catalog/fedora/repository.json fcrepo-webapp-4.0.0-jetty-console.war --headless`
 
 To run Fedora without the BIBFRAME specific Content models:  
 
