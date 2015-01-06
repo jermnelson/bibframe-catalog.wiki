@@ -9,7 +9,7 @@ WAR file
 (https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.0.0/fcrepo-webapp-4.0.0-jetty-console.war) 
 
 The current version of [BIBFRAME Catalog][BFC] uses the first 4.0.0 production release
-located at (https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.0.0).
+located at (https://github.com/fcrepo4/fcrepo4/releases/tag/fcrepo-4.0.0).
 
 #### Starting Fedora 4
 From the command-line, change directories to the fedora in bibframe directory.
