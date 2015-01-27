@@ -4,7 +4,7 @@ functionality and durability is provided by [Fedora 4][FF].
 ## Administration
 
 ### Quickstart
-The quickest way to get [Fedora][FF] up and running is download the one-click
+The quickest way to get [Fedora][FF] up and running is downloading the one-click
 WAR file 
 (https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.0.0/fcrepo-webapp-4.0.0-jetty-console.war) 
 
