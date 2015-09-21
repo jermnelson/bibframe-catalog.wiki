@@ -1,5 +1,5 @@
 # Running [BIBCAT][BC] and Supporting Applications with Docker Compose
-The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to launch a BIBCAT Catalog Docker container that connects to a running [BIBFRAME][BF] [Elasticsearch][ES] Docker container and a Semantic Server made up of an [Tomcat](http://tomcat.apache.org/) application server running [Fedora 4.3][FF] and [Blazegraph][BG] as a [Linked Data Platform](http://www.w3.org/TR/2015/REC-ldp-20150226/) and a triple-store providing a SPARQL endpoint. The Semantic Server offers a light-weight API for automating common 
+The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to launch a BIBCAT Catalog Docker container that connects to a running [BIBFRAME][BF] [Elasticsearch][ES] Docker container and a Semantic Server made up of an [Tomcat](http://tomcat.apache.org/) application server running [Fedora 4.3][FF] and [Blazegraph][BG] as a [Linked Data Platform](http://www.w3.org/TR/2015/REC-ldp-20150226/) and a triple-store providing a SPARQL endpoint. All of the default settings can be adjusted by customizing the [docker-compose.yml](https://github.com/jermnelson/bibframe-catalog/blob/development/docker-compose.yml) YAML file
 
 ## Installing
 1. Install [Docker](https://docs.docker.com/installation/ubuntulinux/) on your host server. [Bibcat][BC] runs on the [Ubuntu LTS 14.04](http://www.ubuntu.com/server) distribution.
@@ -10,7 +10,7 @@ The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to 
 The quickest way to get [BIBCAT][BC] running on port 80 is to run the following command `docker-compose up` from inside the bibcat directory. This will first download the latest Docker images for [BIBCAT Image](https://hub.docker.com/r/jermnelson/bibcat/), [BIBFRAME Search](https://hub.docker.com/r/jermnelson/bibframe-search/), and [Semantic Server Core](https://hub.docker.com/r/jermnelson/semantic-server-core/) to your host and then launches three containers with the following services on these host ports:
 * Webserver [nginx](http://nginx.org/en/) on port 80 using [Flask]() micro web framework as middle-ware.
 * [Fedora 4][FF] accessible through Tomcat at [http://localhost:8080/fedora](http://localhost:8080/fedora) . This Docker container saves its data to a mounted volume on the Docker daemon host at `/opt/semantic_server/fcrepo4-data`.
-* [Blazegraph][BG] accessible through Tomcat at [http://localhost:8080/bigdata](http://localhost:8080/bigdata), SPARQL endpoint is available at (http:localhost:8080/bigdata/sparql). Blazegraph saves it data to a mounted volume on the Docker daemon at `
+* [Blazegraph][BG] accessible through Tomcat at [http://localhost:8080/bigdata](http://localhost:8080/bigdata), SPARQL endpoint is available at [http://localhost:8080/bigdata/sparql](http//:localhost:8080/bigdata/sparql). Blazegraph saves it data to a mounted volume on the Docker daemon at `/opt/semantic_server/blazegraph`.
 * [Elasticsearch][ES] running on [http:localhost:9200].
  
 Running an empty Bibcat instance is useful for testing and for a quick and small local catalog and digital repository. 
