@@ -1,5 +1,5 @@
 # Running [BIBCAT][BC] and Supporting Applications with Docker Compose
-The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to launch a running BIBCAT Catalog instance that connects to a running [BIBFRAME][BF] [Elasticsearch][ES] instance and a Semantic Server instance made up of an [Tomcat](http://tomcat.apache.org/) application server running [Fedora 4.3][FF] and [Blazegraph][BG] as a [Linked Data Platform]() and a triple-store providing a SPARQL endpoint. The Semantic Server offers a light-weight API for automating common 
+The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to launch a BIBCAT Catalog Docker container that connects to a running [BIBFRAME][BF] [Elasticsearch][ES] Docker container and a Semantic Server made up of an [Tomcat](http://tomcat.apache.org/) application server running [Fedora 4.3][FF] and [Blazegraph][BG] as a [Linked Data Platform](http://www.w3.org/TR/2015/REC-ldp-20150226/) and a triple-store providing a SPARQL endpoint. The Semantic Server offers a light-weight API for automating common 
 
 ## Installing
 1. Install [Docker](https://docs.docker.com/installation/ubuntulinux/) on your host server. [Bibcat][BC] runs on the [Ubuntu LTS 14.04](http://www.ubuntu.com/server) distribution.
