@@ -4,7 +4,7 @@ The latest live demo of the BIBCAT system is at
   
 
 ## Getting Started
-*   [Docker Compose](Docker-startup)
+*   [Docker Compose](Docker-compose)
 
 ## User Help Guide
 This project is in active development with a user help guide in progress.
