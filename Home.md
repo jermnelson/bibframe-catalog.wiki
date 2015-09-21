@@ -4,8 +4,7 @@ The latest live demo of the BIBCAT system is at
   
 
 ## Getting Started
-*   [Install Fedora 4](Fedora-4)
-*   [Install Elastic Search](Elastic-Search)
+*   [Docker Compose](Docker-startup)
 
 ## User Help Guide
 This project is in active development with a user help guide in progress.
