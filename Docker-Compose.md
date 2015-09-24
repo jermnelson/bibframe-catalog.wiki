@@ -8,7 +8,7 @@ The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to 
 
 ## Running BIBCAT with Empty Semantic Server and Search Index
 1. Navigate to the main directory of the extracted file from step 3 above.
-1. Run the following command line 'sudo docker-compose up' This will execute the docker-compose.yml file.
+1. Run the following command line `sudo docker-compose up` This will execute the docker-compose.yml file.
 
 This is the quickest way to get [BIBCAT][BC] running on port 80. This will download the latest Docker images for [BIBCAT Image](https://hub.docker.com/r/jermnelson/bibcat/), [BIBFRAME Search](https://hub.docker.com/r/jermnelson/bibframe-search/), and [Semantic Server Core](https://hub.docker.com/r/jermnelson/semantic-server-core/) to your host and then launches three containers with the following services on these host ports:
 * Webserver [nginx](http://nginx.org/en/) on port 80 using [Flask]() micro web framework as middle-ware.
@@ -19,9 +19,12 @@ This is the quickest way to get [BIBCAT][BC] running on port 80. This will downl
 Running an empty Bibcat instance is useful for testing and for a quick and small local catalog and digital repository. 
 
 ## Running BIBCAT with Library of Congress *Mark Twain* and *Bible* Sample Set
-To run [BIBCAT][BC] with the working sample set of converted MARC21 to BIBFRAME RDF graphs using the Library of Congress [marc2bibframe](https://github.com/lcnetdev/marc2bibframe) converter, download the following gzipped tar file and extract it the to the following directories:
-* Elastic search [zip file](https://drive.google.com/file/d/0B_w6vMpHL8o_MFA3VExIRkljNEU/view?usp=sharing) that should be extracted to a temporary location and then move the `search/data` directory to the `/opt/elasticsearch/data` directory.
-* Fedora Four and Elasticsearch have been disabled for this demo.
+To run [BIBCAT][BC] with a working sample set of converted MARC21 to BIBFRAME RDF graphs using the Library of Congress [marc2bibframe](https://github.com/lcnetdev/marc2bibframe) converter, follow these directions before running `sudo docker-compose up` command:
+
+1. Download the gzipped tar file [loc-search-2015-06-03.tgz](https://drive.google.com/file/d/0B_w6vMpHL8o_MFA3VExIRkljNEU/view?usp=sharing)
+1. Extract the zip file to a local directory: `tar xvf loc-search-2015-06-03.tgz` which should create a new **search** directory.
+1. Move the `search/data` directory to the `/opt/elasticsearch/data` directory on your Docker host
+1. Change directories to the main BIBCAT directory and then run `sudo docker-compose up`
 
 [BC]: http://bibcat.org
 [BF]: http://bibframe.org/
