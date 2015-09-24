@@ -9,6 +9,7 @@ The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to 
 ## Running BIBCAT with Empty Semantic Server and Search Index
 1. Navigate to the main directory from the extracted file from step 3 above.
 1. Run the following command line 'sudo docker-compose up' This will execute the docker-compose.yml file.
+
 This is the quickest way to get [BIBCAT][BC] running on port 80. This will download the latest Docker images for [BIBCAT Image](https://hub.docker.com/r/jermnelson/bibcat/), [BIBFRAME Search](https://hub.docker.com/r/jermnelson/bibframe-search/), and [Semantic Server Core](https://hub.docker.com/r/jermnelson/semantic-server-core/) to your host and then launches three containers with the following services on these host ports:
 * Webserver [nginx](http://nginx.org/en/) on port 80 using [Flask]() micro web framework as middle-ware.
 * [Fedora 4][FF] accessible through Tomcat at [http://localhost:8080/fedora](http://localhost:8080/fedora) . This Docker container saves its data to a mounted volume on the Docker daemon host at `/opt/semantic_server/fcrepo4-data`.
