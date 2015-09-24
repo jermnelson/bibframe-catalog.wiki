@@ -7,7 +7,7 @@ The easiest way to run the [BIBCAT][BC] stack is to use [Docker Compose][DC] to 
 1. Either clone the [BIBCAT](https://github.com/jermnelson/bibframe-catalog/) git repository or download and extract the latest [zip file](https://github.com/jermnelson/bibframe-catalog/archive/development.zip).
 
 ## Running BIBCAT with Empty Semantic Server and Search Index
-1. Navigate to the main directory from the extracted file from step 3 above.
+1. Navigate to the main directory of the extracted file from step 3 above.
 1. Run the following command line 'sudo docker-compose up' This will execute the docker-compose.yml file.
 
 This is the quickest way to get [BIBCAT][BC] running on port 80. This will download the latest Docker images for [BIBCAT Image](https://hub.docker.com/r/jermnelson/bibcat/), [BIBFRAME Search](https://hub.docker.com/r/jermnelson/bibframe-search/), and [Semantic Server Core](https://hub.docker.com/r/jermnelson/semantic-server-core/) to your host and then launches three containers with the following services on these host ports:
